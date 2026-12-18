@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/project-banner.svg" alt="Video Drift by vkardin" width="100%"></p>
+<p align="center"><img src=".github/assets/banner-en.png" alt="Video Drift: Video in a small window above everything else" width="100%"></p>
 
 <h1 align="center">Video Drift</h1>
 

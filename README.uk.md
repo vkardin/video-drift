@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/project-banner.svg" alt="Video Drift by vkardin" width="100%"></p>
+<p align="center"><img src=".github/assets/banner-uk.png" alt="Video Drift: Відео у віконці поверх усього іншого" width="100%"></p>
 
 <h1 align="center">Video Drift</h1>
 
