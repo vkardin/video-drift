@@ -237,3 +237,27 @@ test('full library filters sites, saves edits, removes and restores watch-later 
   await page.waitForFunction(() => document.querySelector('video-drift-player').shadowRoot.querySelector('.fl-subs').textContent === 'Named cue outside stale video bounds');
   assert.deepEqual(errors, []);
 });
+
+test('content: finds videos in open, nested and late shadow roots', async (t) => {
+  const { page, base, errors } = await setup(t);
+  await page.goto(base + '/fixture');
+  await page.addScriptTag({ path: path.join(root, 'extension/shared/store.js') });
+  await page.addScriptTag({ path: path.join(root, 'extension/content/content.js') });
+  const count = () => page.evaluate(() => new Promise((resolve) => window.contentListener({ type: 'status' }, {}, (r) => resolve(r ? r.videos.length : 0))));
+  const before = await count();
+  await page.evaluate(() => {
+    const box = '<video style="width:400px;height:225px"></video>';
+    const open = document.createElement('x-open');
+    open.attachShadow({ mode: 'open' }).innerHTML = box;
+    const late = document.createElement('x-late');
+    const inner = document.createElement('x-inner');
+    late.attachShadow({ mode: 'open' }).append(inner);
+    document.body.append(open, late);
+    setTimeout(() => { inner.attachShadow({ mode: 'open' }).innerHTML = box; document.body.append(document.createElement('i')); }, 1000);
+  });
+  for (let i = 0; i < 80 && await count() !== before + 2; i++) await page.waitForTimeout(100);
+  assert.equal(await count(), before + 2);
+  await page.evaluate(() => document.querySelector('x-open').remove());
+  assert.equal(await count(), before + 1);
+  assert.deepEqual(errors, []);
+});

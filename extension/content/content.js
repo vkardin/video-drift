@@ -37,8 +37,55 @@
 
   function videos() {
     const list = Array.from(document.querySelectorAll('video'));
+    for (const root of shadowRoots) {
+      if (root.host.isConnected) list.push(...root.querySelectorAll('video'));
+      else shadowRoots.delete(root);
+    }
     if (state.video && !list.includes(state.video)) list.push(state.video);
     return list;
+  }
+
+  // Players built as web components (Reddit and others) keep the video inside a shadow root, which
+  // querySelectorAll does not enter. The page is walked only after it has changed, in short idle
+  // portions, so that a large page stays smooth.
+  const shadowRoots = new Set();
+  let dirty = true;
+  let scanning = false;
+  const later = (f) => (window.requestIdleCallback ? window.requestIdleCallback(f, { timeout: 800 }) : setTimeout(f, 30));
+
+  function shadowOf(el) {
+    if (el.shadowRoot || !el.localName.includes('-') || el.localName.startsWith('video-drift-')) return el.shadowRoot;
+    try {   // closed roots are visible to extension scripts only
+      return (typeof el.openOrClosedShadowRoot !== 'undefined' ? el.openOrClosedShadowRoot : globalThis.chrome.dom && globalThis.chrome.dom.openOrClosedShadowRoot(el)) || null;
+    } catch (e) { return null; }
+  }
+
+  function deepScan() {
+    if (scanning || !dirty || document.hidden) return;
+    scanning = true;
+    dirty = false;
+    const queue = [[document, 0]];
+    let walker = null, depth = 0, count = 0;
+    const pump = () => {
+      const t0 = performance.now();
+      for (;;) {
+        if (!walker) {
+          const next = queue.shift();
+          if (!next) { scanning = false; scan(); return; }
+          depth = next[1];
+          walker = document.createTreeWalker(next[0], NodeFilter.SHOW_ELEMENT);
+        }
+        const el = walker.nextNode();
+        if (!el) { walker = null; continue; }
+        const root = shadowOf(el);
+        if (root) {
+          if (!shadowRoots.has(root)) { shadowRoots.add(root); pageObserver.observe(root, { childList: true, subtree: true }); }
+          if (depth < 6) queue.push([root, depth + 1]);
+        }
+        if ((++count & 255) === 0 && performance.now() - t0 > 6) { later(pump); return; }
+      }
+    };
+    pump();
   }
 
   function pickVideo() {
@@ -115,9 +162,11 @@
       if (v && v.readyState > 0) setTimeout(() => { seekFromHash(v); offerResume(v); }, 1200);
     }
   }
+  const pageObserver = new MutationObserver(() => { dirty = true; clearTimeout(scan._t); scan._t = setTimeout(scan, 500); });
+  pageObserver.observe(document.documentElement, { childList: true, subtree: true });
   scan();
-  new MutationObserver(() => { clearTimeout(scan._t); scan._t = setTimeout(scan, 500); })
-    .observe(document.documentElement, { childList: true, subtree: true });
+  deepScan();
+  setInterval(deepScan, 1500);
   window.addEventListener('pagehide', () => { const v = pickVideo(); if (v) savePos(v, true); });
 
   // Apply generic time links when media metadata actually arrives, even on slow pages.
