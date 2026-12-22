@@ -1,22 +1,17 @@
+<!-- header:start -->
 <p align="center"><img src=".github/assets/banner-en.png" alt="Video Drift: Video in a small window above everything else" width="100%"></p>
 
-<h1 align="center">Video Drift</h1>
-
-<p align="center"><b>A floating video player that remembers where you stopped</b><br>
-English · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a></p>
-
 <p align="center">
-<a href="https://chromewebstore.google.com/detail/bphdaamcfgjhecpjhoklmionmhoemocd"><img alt="Chrome Web Store" src="https://img.shields.io/chrome-web-store/v/bphdaamcfgjhecpjhoklmionmhoemocd?label=Chrome&logo=googlechrome&logoColor=white"></a>
-<a href="https://addons.mozilla.org/firefox/addon/video-drift-floating-player/"><img alt="Firefox" src="https://img.shields.io/amo/v/video-drift-floating-player?label=Firefox&logo=firefoxbrowser&logoColor=white"></a>
-<a href="https://vkardin.github.io/video-drift/"><img alt="Website" src="https://img.shields.io/badge/site-vkardin.github.io%2Fvideo--drift-222"></a>
-<a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+<a href="https://chromewebstore.google.com/detail/bphdaamcfgjhecpjhoklmionmhoemocd"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-drift-chrome-en.svg" height="46" alt="Chrome"></a>
+<a href="https://addons.mozilla.org/firefox/addon/video-drift-floating-player/"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-drift-firefox-en.svg" height="46" alt="Firefox"></a>
+<a href="https://vkardin.github.io/video-drift/"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-drift-site-en.svg" height="46" alt="Website"></a>
 </p>
 
+<p align="center">Chrome, Edge, Opera, Firefox · free · MIT<br>
+<b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a></p>
+<!-- header:end -->
+
 Video Drift pops any web video into a floating window that stays on top while you work. The site's subtitles go with it, the exact second you stopped is remembered for every video, and your notes to the frame export to a tidy Markdown file. Works on YouTube, Twitch, online courses and any other site with HTML5 video. Free, no account needed.
-
-## Version 2.0
-
-A dedicated viewing library groups Continue, Watch later and Bookmarks, with search and site filters. Export a JSON backup and merge it back on another installation. The in-page player remembers its position and size, offers expandable controls and an A–B repeat button (set A, set B, click again to clear). Subtitle size, background and bottom offset are adjustable in the popup settings. Select between multiple videos in the current frame. Existing 1.x history and bookmarks remain compatible.
 
 ## Install
 
@@ -46,14 +41,9 @@ A dedicated viewing library groups Continue, Watch later and Bookmarks, with sea
 | Bookmark the current moment | <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> |
 | In the floating window | <kbd>Space</kbd>, <kbd>←</kbd>/<kbd>→</kbd> ±5 s, <kbd>&lt;</kbd>/<kbd>&gt;</kbd> speed |
 
-## Privacy
+## Version 2.0
 
-Video Drift collects no data and sends nothing anywhere: everything runs on your device. [Privacy policy](https://vkardin.github.io/video-drift/privacy.html).
-
-## Feedback and support
-
-- Ideas and bug reports: [feedback page](https://vkardin.github.io/video-drift/support.html) or [GitHub Issues](../../issues/new/choose)
-- Support the project with crypto: [https://vkardin.github.io/video-drift/#donate](https://vkardin.github.io/video-drift/#donate)
+A dedicated viewing library groups Continue, Watch later and Bookmarks, with search and site filters. Export a JSON backup and merge it back on another installation. The in-page player remembers its position and size, offers expandable controls and an A–B repeat button (set A, set B, click again to clear). Subtitle size, background and bottom offset are adjustable in the popup settings. Select between multiple videos in the current frame. Existing 1.x history and bookmarks remain compatible.
 
 ## Repository
 
@@ -63,11 +53,6 @@ Video Drift collects no data and sends nothing anywhere: everything runs on your
 | [`docs/`](docs) | Maintenance notes and README screenshots. The website lives in [vkardin.github.io](https://github.com/vkardin/vkardin.github.io/tree/main/video-drift) |
 | [`store/`](store) | Store listing texts and graphics specification |
 | [`tools/`](tools) | `build.py` packs the Chrome and Firefox zips |
-
-
-## License
-
-[MIT](LICENSE) © vkardin
 
 ## Development checks
 
@@ -84,20 +69,23 @@ video from the in-page player with mirrored subtitles. Browser tests use local f
 with extension API and media state stubs; live sites, real Document PiP and Firefox
 still need manual checks. Set `CHROMIUM_PATH` to use an existing Chromium executable.
 
+## Privacy
+
+Video Drift collects no data and sends nothing anywhere: everything runs on your device. [Privacy policy](https://vkardin.github.io/video-drift/privacy.html).
+
+## Feedback and support
+
+- Bugs and ideas: [GitHub Issues](https://github.com/vkardin/video-drift/issues) or [feedback page](https://vkardin.github.io/video-drift/support.html)
+- The program is free. If it helps you, you can support it on [Ko-fi](https://ko-fi.com/vkardin), [Donatello](https://donatello.to/vkardin) or [with crypto](https://vkardin.github.io/video-drift/#donate). A star here helps too.
+
+## License
+
+[MIT](LICENSE) © vkardin
+
 <!-- project-family:start -->
+## More programs
 
-[**vkardin / tools — all projects ↗**](https://vkardin.github.io/)
-## More tools by vkardin
+<p><a href="https://vkardin.github.io/video-glow/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-video-glow-en.svg" alt="Video Glow: Soft light around the video, in the colours of the picture"></a><a href="https://vkardin.github.io/leveler/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-leveler-en.svg" alt="Leveler: You hear the dialogue, explosions don’t blast"></a><a href="https://vkardin.github.io/snapt/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-snapt-en.svg" alt="Snapt: A screenshot in one key, arrows right on top"></a><a href="https://vkardin.github.io/koly/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-koly-en.svg" alt="Коли Є: When the power goes off, and when it is back"></a><a href="https://github.com/vkardin/porih"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-porih-en.svg" alt="Поріг: A courier’s route right to the door, with the intercom code"></a><a href="https://vkardin.github.io/blackoutmode/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-blackoutmode-en.svg" alt="BlackoutMode: Your laptop lasts until the power is back"></a><a href="https://vkardin.github.io/tukk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-tukk-en.svg" alt="Tukk: Shake the phone, the flashlight is on"></a><a href="https://vkardin.github.io/klokko/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-klokko-en.svg" alt="Klokko: A calm clock while your phone charges"></a><a href="https://vkardin.github.io/uni-homebot/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-uni-homebot-en.svg" alt="UNI: Your home server answers in Telegram"></a></p>
 
-| Project | Description |
-| --- | --- |
-| **[Video Glow](https://vkardin.github.io/video-glow/)** | Ambient light around web videos. Soft glow, LED strips and room colour. [GitHub](https://github.com/vkardin/video-glow) |
-| **[Leveler](https://vkardin.github.io/leveler/)** | Even loudness, clearer dialogue, an equalizer and playback speed controls. [GitHub](https://github.com/vkardin/leveler) |
-| **[Snapt](https://vkardin.github.io/snapt/)** | Capture, annotate and export. A Windows, macOS and Linux app, plus a browser extension. [GitHub](https://github.com/vkardin/snapt) |
-| **[Коли Є](https://vkardin.github.io/koly/)** | Power outage schedules for every region of Ukraine: status now, a countdown, today and tomorrow. Windows widget. [GitHub](https://github.com/vkardin/koly) |
-| **[BlackoutMode](https://vkardin.github.io/blackoutmode/)** | Keeps a laptop alive through power outages: cuts the draw, counts the time left on battery and power bank. Windows. [GitHub](https://github.com/vkardin/blackoutmode) |
-| **[Tukk](https://vkardin.github.io/tukk/)** | Phone gestures for everyday actions: shake for the flashlight, flip for silence. Android. [GitHub](https://github.com/vkardin/tukk) |
-| **[UNI](https://vkardin.github.io/uni-homebot/)** | Your home server in Telegram: apps, monitoring, notifications and a Mini App. [GitHub](https://github.com/vkardin/uni-homebot) |
-
-[github.com/vkardin](https://github.com/vkardin) · Independent tools · open source
+<p align="center"><a href="https://vkardin.github.io/">All programs</a> · <a href="https://github.com/vkardin">github.com/vkardin</a></p>
 <!-- project-family:end -->

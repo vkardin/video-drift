@@ -1,22 +1,17 @@
+<!-- header:start -->
 <p align="center"><img src=".github/assets/banner-uk.png" alt="Video Drift: Відео у віконці поверх усього іншого" width="100%"></p>
 
-<h1 align="center">Video Drift</h1>
-
-<p align="center"><b>Плаваючий відеоплеєр, який пам'ятає, де ви зупинилися</b><br>
-<a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · Українська</p>
-
 <p align="center">
-<a href="https://chromewebstore.google.com/detail/bphdaamcfgjhecpjhoklmionmhoemocd"><img alt="Chrome Web Store" src="https://img.shields.io/chrome-web-store/v/bphdaamcfgjhecpjhoklmionmhoemocd?label=Chrome&logo=googlechrome&logoColor=white"></a>
-<a href="https://addons.mozilla.org/firefox/addon/video-drift-floating-player/"><img alt="Firefox" src="https://img.shields.io/amo/v/video-drift-floating-player?label=Firefox&logo=firefoxbrowser&logoColor=white"></a>
-<a href="https://vkardin.github.io/video-drift/"><img alt="Website" src="https://img.shields.io/badge/site-vkardin.github.io%2Fvideo--drift-222"></a>
-<a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+<a href="https://chromewebstore.google.com/detail/bphdaamcfgjhecpjhoklmionmhoemocd"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-drift-chrome-uk.svg" height="46" alt="Chrome"></a>
+<a href="https://addons.mozilla.org/firefox/addon/video-drift-floating-player/"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-drift-firefox-uk.svg" height="46" alt="Firefox"></a>
+<a href="https://vkardin.github.io/video-drift/uk/"><img src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/button-video-drift-site-uk.svg" height="46" alt="Сайт"></a>
 </p>
 
+<p align="center">Chrome, Edge, Opera, Firefox · безкоштовно · MIT<br>
+<a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <b>Українська</b></p>
+<!-- header:end -->
+
 Video Drift виносить будь-яке веб-відео у плаваюче вікно поверх інших, поки ви працюєте. Субтитри сайту переїжджають разом із ним, точна секунда зупинки запам'ятовується для кожного відео, а нотатки до кадру вивантажуються в охайний Markdown. Працює на YouTube, Twitch, онлайн-курсах і будь-якому іншому сайті з HTML5-відео. Безкоштовно, без акаунта.
-
-## Версія 2.0
-
-Окрема бібліотека: «Продовжити», «Подивитися пізніше», закладки, пошук і фільтр сайтів. Копія JSON об’єднується з наявними даними; видалення в бібліотеці можна скасувати. Мініплеєр запам’ятовує розмір і положення. Додаткові кнопки згортаються; A–B задає початок, кінець і вимикає повтор третім натисканням. У налаштуваннях доступні розмір, тло і відступ субтитрів. Вибір відео працює в поточному фреймі. Дані 1.x зберігаються.
 
 ## Встановлення
 
@@ -49,14 +44,9 @@ Video Drift виносить будь-яке веб-відео у плаваюч
 | Закладка на поточний момент | <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> |
 | У плаваючому вікні | <kbd>Пробіл</kbd>, <kbd>←</kbd>/<kbd>→</kbd> ±5 с, <kbd>&lt;</kbd>/<kbd>&gt;</kbd> швидкість |
 
-## Приватність
+## Версія 2.0
 
-Video Drift не збирає даних і нічого нікуди не надсилає: усе працює на вашому пристрої. [Політика конфіденційності](https://vkardin.github.io/video-drift/privacy.html).
-
-## Зворотний зв'язок і підтримка
-
-- Ідеї та помилки: [сторінка зворотного зв'язку](https://vkardin.github.io/video-drift/support.html) або [GitHub Issues](../../issues/new/choose)
-- Підтримати проєкт криптовалютою: [https://vkardin.github.io/video-drift/#donate](https://vkardin.github.io/video-drift/#donate)
+Окрема бібліотека: «Продовжити», «Подивитися пізніше», закладки, пошук і фільтр сайтів. Копія JSON об’єднується з наявними даними; видалення в бібліотеці можна скасувати. Мініплеєр запам’ятовує розмір і положення. Додаткові кнопки згортаються; A–B задає початок, кінець і вимикає повтор третім натисканням. У налаштуваннях доступні розмір, тло і відступ субтитрів. Вибір відео працює в поточному фреймі. Дані 1.x зберігаються.
 
 ## Репозиторій
 
@@ -67,25 +57,23 @@ Video Drift не збирає даних і нічого нікуди не на�
 | [`store/`](store) | Тексти для магазинів і специфікація графіки |
 | [`tools/`](tools) | `build.py` збирає zip для Chrome і Firefox |
 
+## Приватність
+
+Video Drift не збирає даних і нічого нікуди не надсилає: усе працює на вашому пристрої. [Політика конфіденційності](https://vkardin.github.io/video-drift/privacy.html).
+
+## Зворотний зв’язок і підтримка
+
+- Помилки та ідеї: [GitHub Issues](https://github.com/vkardin/video-drift/issues) або [сторінка зворотного зв’язку](https://vkardin.github.io/video-drift/uk/support.html)
+- Програма безкоштовна. Якщо вона вам допомагає, її можна підтримати на [Ko-fi](https://ko-fi.com/vkardin), [Donatello](https://donatello.to/vkardin) або [криптовалютою](https://vkardin.github.io/video-drift/uk/#donate). Зірка тут теж допомагає.
 
 ## Ліцензія
 
 [MIT](LICENSE) © vkardin
 
 <!-- project-family:start -->
+## Інші програми
 
-[**vkardin / tools — каталог усіх проєктів ↗**](https://vkardin.github.io/)
-## Інші інструменти від vkardin
+<p><a href="https://vkardin.github.io/video-glow/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-video-glow-uk.svg" alt="Video Glow: М’яке світло навколо відео в колір кадру"></a><a href="https://vkardin.github.io/leveler/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-leveler-uk.svg" alt="Leveler: Діалоги чути, вибухи не глушать"></a><a href="https://vkardin.github.io/snapt/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-snapt-uk.svg" alt="Snapt: Скриншот однією клавішею, стрілки одразу поверх"></a><a href="https://vkardin.github.io/koly/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-koly-uk.svg" alt="Коли Є: Коли вимкнуть і коли ввімкнуть світло"></a><a href="https://github.com/vkardin/porih"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-porih-uk.svg" alt="Поріг: Маршрут кур’єра до самих дверей, з кодом домофона"></a><a href="https://vkardin.github.io/blackoutmode/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-blackoutmode-uk.svg" alt="BlackoutMode: Ноутбук доживає до кінця відключення"></a><a href="https://vkardin.github.io/tukk/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-tukk-uk.svg" alt="Tukk: Струснув телефон, засвітився ліхтарик"></a><a href="https://vkardin.github.io/klokko/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-klokko-uk.svg" alt="Klokko: Спокійний годинник, поки телефон заряджається"></a><a href="https://vkardin.github.io/uni-homebot/uk/"><img align="top" width="33.33%" src="https://raw.githubusercontent.com/vkardin/vkardin/main/assets/readme/tile-uni-homebot-uk.svg" alt="UNI: Домашній сервер відповідає в Telegram"></a></p>
 
-| Проєкт | Опис |
-| --- | --- |
-| **[Video Glow](https://vkardin.github.io/video-glow/)** | Підсвічування навколо відео в колір кадру. М’яке світло, LED-стрічка й колір кімнати. [GitHub](https://github.com/vkardin/video-glow) |
-| **[Leveler](https://vkardin.github.io/leveler/)** | Рівна гучність, розбірливі діалоги, еквалайзер і керування швидкістю. [GitHub](https://github.com/vkardin/leveler) |
-| **[Snapt](https://vkardin.github.io/snapt/)** | Знімки екрана, стрілки й підписи. Застосунок для Windows, macOS та Linux і розширення браузера. [GitHub](https://github.com/vkardin/snapt) |
-| **[Коли Є](https://vkardin.github.io/koly/uk/)** | Графіки відключень світла для всіх областей України: статус зараз, зворотний відлік, сьогодні й завтра. Віджет для Windows. [GitHub](https://github.com/vkardin/koly) |
-| **[BlackoutMode](https://vkardin.github.io/blackoutmode/uk/)** | Ноутбук доживає до кінця відключення світла: знижує споживання, рахує, на скільки вистачить батареї та павербанка. Windows. [GitHub](https://github.com/vkardin/blackoutmode) |
-| **[Tukk](https://vkardin.github.io/tukk/uk/)** | Жести телефоном для щоденних дій: струсити для ліхтарика, перевернути для тиші. Android. [GitHub](https://github.com/vkardin/tukk) |
-| **[UNI](https://vkardin.github.io/uni-homebot/)** | Домашній сервер у Telegram: застосунки, моніторинг, сповіщення й мінізастосунок. [GitHub](https://github.com/vkardin/uni-homebot) |
-
-[github.com/vkardin](https://github.com/vkardin) · Незалежні інструменти · відкритий код
+<p align="center"><a href="https://vkardin.github.io/uk/">Усі програми</a> · <a href="https://github.com/vkardin">github.com/vkardin</a></p>
 <!-- project-family:end -->
