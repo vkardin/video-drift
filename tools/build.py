@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build Video Drift release archives for Chrome-family browsers and Firefox.
+"""Build Video Drift release archives for Chrome-family browsers, Opera Add-ons and Firefox.
 
 Usage:
-    python3 tools/build.py            # builds both targets into dist/
+    python3 tools/build.py            # builds every target into dist/
     python3 tools/build.py chrome     # one target only
 
 The version is read from extension/manifest.json and is always part of the
@@ -41,6 +41,17 @@ def firefox_manifest(m):
     return m
 
 
+def opera_manifest(m):
+    """Opera Add-ons refuses Period and Comma as shortcut keys, so there the
+    speed commands come without a default key; it can be set in opera://extensions."""
+    m = json.loads(json.dumps(m))
+    for command in m.get("commands", {}).values():
+        keys = command.get("suggested_key", {})
+        if any(k.endswith(("+Period", "+Comma")) for k in keys.values()):
+            del command["suggested_key"]
+    return m
+
+
 def files():
     for p in sorted(SRC.rglob("*")):
         if p.is_file() and p.name not in SKIP and p.name != "manifest.json":
@@ -60,13 +71,15 @@ def pack(target, manifest):
 
 
 def main(argv):
-    targets = argv[1:] or ["chrome", "firefox"]
+    targets = argv[1:] or ["chrome", "opera", "firefox"]
     base = load_manifest()
     if not base.get("version"):
         sys.exit("manifest.json has no version")
     for target in targets:
         if target == "chrome":
             pack("chrome", base)
+        elif target == "opera":
+            pack("opera", opera_manifest(base))
         elif target == "firefox":
             pack("firefox", firefox_manifest(base))
         else:

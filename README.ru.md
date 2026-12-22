@@ -55,7 +55,7 @@ Video Drift выносит любое веб-видео в плавающее о
 | [`extension/`](extension) | Исходники расширения (загрузка через `chrome://extensions` → режим разработчика → «Загрузить распакованное») |
 | [`docs/`](docs) | Заметки по поддержке и скриншоты для README. Сайт живёт в [vkardin.github.io](https://github.com/vkardin/vkardin.github.io/tree/main/video-drift) |
 | [`store/`](store) | Тексты для магазинов и спецификация графики |
-| [`tools/`](tools) | `build.py` собирает zip для Chrome и Firefox |
+| [`tools/`](tools) | `build.py` собирает zip для Chrome, Opera и Firefox |
 
 ## Приватность
 
